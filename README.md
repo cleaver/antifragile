@@ -1,6 +1,8 @@
 # Antifragile
 
-Make significant mistakes harder to repeat. Remove the opportunity first, enforce remaining constraints close to the state they protect and keep independent evidence that a defect would be detected. Spend verification effort in proportion to risk.
+These skills embrace the concept of [antifragility](https://en.wikipedia.org/wiki/Antifragility). Each successive time someone breaks your repository it should become harder to break. Think of muscles or any system that gets stronger in response to stress.
+
+Approach: Make significant mistakes harder to repeat. Remove the opportunity first, enforce remaining constraints close to the state they protect and keep independent evidence that a defect would be detected. Spend verification effort in proportion to risk.
 
 ## Use
 
