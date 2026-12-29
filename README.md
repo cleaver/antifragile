@@ -1,0 +1,22 @@
+# Antifragile
+
+Make significant mistakes harder to repeat. Remove the opportunity first, enforce remaining constraints close to the state they protect and keep independent evidence that a defect would be detected. Spend verification effort in proportion to risk.
+
+## Use
+
+For a trial without installation, ask an agent to read [the entry point](skills/antifragile/SKILL.md) and apply it to one change. For future project installation, copy all seven directories inside `skills/` as siblings under the target repository's `.agents/skills/`. Check for name collisions first. Start a fresh session and confirm discovery. Keep the siblings together for relative navigation.
+
+Invoke `$antifragile` for routine engineering or select a workflow directly. For example, “Use $antifragile-review to check this diff for lost guarantees.” The other suffixes are architecture, verification, correct, formal and tdd. Each directory contains one SKILL.md. Shared priorities live in the entry point. No runtime scripts or upstream skills are required.
+
+[Design history](DESIGN.md) explains how this independent collection adapts poteto-mode. It keeps structural prevention and real evidence while dropping mandatory orchestration and principle reporting.
+
+## Maintain
+
+Keep commands, incident records, approved exceptions, pattern catalogues and model configurations in the adopting project. Put portable judgment in the narrowest existing workflow. Before adding a skill, show a distinct recurring trigger and an evaluation that existing guidance misses.
+
+1. Add or revise a scenario in the [evaluation guide](evaluations/README.md). Preserve the old failure as a control.
+2. Change the owning workflow. For a new one, match directory and metadata names, use a single plain description line, link from the router and update the required set in [the validator](evaluations/check.py).
+3. Run `python3 evaluations/check.py` from the collection root. This checks file structure, the local metadata convention, routing and relative Markdown links only. Run the behavioral trials separately and record gaps.
+4. At review, challenge each instruction against current tooling and a counterexample. Remove obsolete or duplicate advice once its risk disappears or a tested guarantee supersedes it. Retest adjacent decisions and call out any weaker protection.
+
+Review upstream changes individually against these cases. There is no automatic sync.
