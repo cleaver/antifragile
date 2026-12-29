@@ -4,7 +4,16 @@ Make significant mistakes harder to repeat. Remove the opportunity first, enforc
 
 ## Use
 
-For a trial without installation, ask an agent to read [the entry point](skills/antifragile/SKILL.md) and apply it to one change. For future project installation, copy all skill directories inside `skills/` as siblings under the target repository's `.agents/skills/`. Check for name collisions first. Start a fresh session and confirm discovery. Keep the siblings together for relative navigation.
+### Where to start
+
+I'd recommend either of these approaches over adopting the whole collection as is.
+
+- **Write your own skills.** Use these as a starting point. Think of a mistake you've had to correct more than once on your project. Borrow what helps and adapt it to the way you work.
+- **Try one change.** Ask an agent to read [the entry point](skills/antifragile/SKILL.md) and apply it to a change you're already planning. See what it catches and what it adds to your workload. No installation required.
+
+### Installation and invocation
+
+To install the collection, copy all skill directories inside `skills/` as siblings under the target repository's `.agents/skills/`. Check for name collisions first. Start a fresh session and confirm discovery. Keep the siblings together for relative navigation.
 
 Invoke `$antifragile` for routine engineering or select a workflow directly. For example, “Use $antifragile-review to check this diff for lost guarantees.” The other suffixes are architecture, patterns, verification, correct, formal and tdd. Each directory contains one SKILL.md. Shared priorities live in the entry point. No runtime scripts or upstream skills are required.
 
