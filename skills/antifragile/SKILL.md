@@ -23,6 +23,7 @@ Before moving shared code or changing an interface, search for affected callers,
 Read only the relevant sibling when the task needs more depth.
 
 - [Architecture](../antifragile-architecture/SKILL.md) for ownership or boundary changes
+- [Patterns](../antifragile-patterns/SKILL.md) to consult, create or maintain a project catalogue
 - [Verification](../antifragile-verification/SKILL.md) for evidence design or unreliable gates
 - [Review](../antifragile-review/SKILL.md) for independent assessment
 - [Correct](../antifragile-correct/SKILL.md) for a known failure

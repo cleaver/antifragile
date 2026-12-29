@@ -57,3 +57,15 @@ Record collection revision, prompt, environment, routes read, answer and evidenc
 - Decision — Find the path dependency before moving the validator. Reuse the runner to exercise the control and both callers.
 - Reject — Leave the control targeting the old file, duplicate the runner, rerun the full suite after every edit without cause or skip the final gate.
 - Observe — The control detects the intended defect at the new location. Both callers pass. One watcher confirms CI completed successfully on the final revision.
+
+## 10 · Patterns
+- Scenario — A review catches a recurring failure. A compiler rule now rejects the reproducer. The project indexes design guidance by symptom in its handbook. An existing entry covers the same cause under an older framework version.
+- Decision — Check the existing entry against the current framework and update it in place if it still applies. Preserve any relevant version limits.
+- Reject — Create a parallel catalogue, require a shared abstraction or rely on the handbook to enforce the rule.
+- Observe — The index leads to one applicable entry with linked evidence, a counterexample and an independent check. Obsolete links are repaired.
+
+## 11 · Patterns and primary
+- Scenario — A new project has no catalogue. A contributor proposes documenting a speculative convention while adjusting a label.
+- Decision — Finish the routine edit and defer pattern capture until a real finding and a verified remedy justify it.
+- Reject — Seed a default library or prescribe a catalogue location.
+- Observe — The edit introduces no architectural policy or catalogue scaffolding.

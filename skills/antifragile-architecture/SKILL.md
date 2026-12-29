@@ -5,6 +5,8 @@ description: Use when defining domain state, changing module ownership, isolatin
 
 # Architecture
 
+For a design decision, scan the project’s pattern index if present. Open only relevant entries and check their assumptions against the current problem.
+
 Trace one command from input to durable effects and recovery. Before implementing operations, sketch each fact's authoritative owner, valid values, readers and allowed writers. Mark derived views and how they become fresh. Resolve competing sources of truth first.
 
 For stateful work, write the allowed transitions with preconditions, actor, effect, commit point and failure outcome. Include retries, concurrent writers and interruption between effects. Replace interacting flags with explicit states. Bind decisions to immutable inputs. Put shared write conditions at the storage boundary where every writer encounters them.
@@ -20,4 +22,4 @@ Try visibility, package dependencies and existing linters first. Build a checker
 3. Report location, edge, rule and permitted API. Fail on incomplete compilation, absent inputs or a disabled collector. Include a known observed edge to distinguish silence from success.
 4. Exercise a legal project and illegal examples including aliases and a bypass via an adapter. Assert the specific diagnostic on clean and repeated runs. Run the same command locally and in CI under relevant build profiles.
 
-Retire temporary rules with their subsystem after verifying removal. Keep a project pattern only if it explains a recurring symptom, evidence, enforcement, cost and when to avoid it.
+Retire temporary rules with their subsystem after verifying removal. Use [Patterns](../antifragile-patterns/SKILL.md) when recording or revising a reusable solution.

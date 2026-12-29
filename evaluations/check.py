@@ -7,7 +7,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SKILLS = ROOT / "skills"
 REQUIRED = {"antifragile"} | {
     "antifragile-" + suffix
-    for suffix in "architecture verification correct review formal tdd".split()
+    for suffix in "architecture patterns verification correct review formal tdd".split()
 }
 
 

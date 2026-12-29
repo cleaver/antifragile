@@ -4,9 +4,11 @@ Make significant mistakes harder to repeat. Remove the opportunity first, enforc
 
 ## Use
 
-For a trial without installation, ask an agent to read [the entry point](skills/antifragile/SKILL.md) and apply it to one change. For future project installation, copy all seven directories inside `skills/` as siblings under the target repository's `.agents/skills/`. Check for name collisions first. Start a fresh session and confirm discovery. Keep the siblings together for relative navigation.
+For a trial without installation, ask an agent to read [the entry point](skills/antifragile/SKILL.md) and apply it to one change. For future project installation, copy all skill directories inside `skills/` as siblings under the target repository's `.agents/skills/`. Check for name collisions first. Start a fresh session and confirm discovery. Keep the siblings together for relative navigation.
 
-Invoke `$antifragile` for routine engineering or select a workflow directly. For example, “Use $antifragile-review to check this diff for lost guarantees.” The other suffixes are architecture, verification, correct, formal and tdd. Each directory contains one SKILL.md. Shared priorities live in the entry point. No runtime scripts or upstream skills are required.
+Invoke `$antifragile` for routine engineering or select a workflow directly. For example, “Use $antifragile-review to check this diff for lost guarantees.” The other suffixes are architecture, patterns, verification, correct, formal and tdd. Each directory contains one SKILL.md. Shared priorities live in the entry point. No runtime scripts or upstream skills are required.
+
+Use [antifragile-patterns](skills/antifragile-patterns/SKILL.md) to consult or maintain a project’s optional architecture catalogue. Each project chooses its entries, format and location. Antifragile supplies the workflow only.
 
 [Design history](DESIGN.md) explains how this independent collection adapts poteto-mode. It keeps structural prevention and real evidence while dropping mandatory orchestration and principle reporting.
 
