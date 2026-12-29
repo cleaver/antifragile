@@ -20,3 +20,7 @@ Keep commands, incident records, approved exceptions, pattern catalogues and mod
 4. At review, challenge each instruction against current tooling and a counterexample. Remove obsolete or duplicate advice once its risk disappears or a tested guarantee supersedes it. Retest adjacent decisions and call out any weaker protection.
 
 Review upstream changes individually against these cases. There is no automatic sync.
+
+## License
+
+[MIT](LICENSE) © 2026 Cleaver Barnes.
